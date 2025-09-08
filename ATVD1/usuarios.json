@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "email": "tiago.laura@gmail.com",
+        "nome":"Tiago"
+        
+    },
+    {
+        "id":2,
+        "email": "kauadsavani@gmail.com",
+        "nome":"Kauã"
+
+    },
+    {
+"id":3,
+"email":"larissa.lima@gmail.com",
+"nome": "Larissa"
+        
+    },
+    {
+        "id": 4,
+        "email":"bielzin.vna@gmail.com",
+        "nome":"Biel"
+
+    },
+    {
+"id":5,
+"email": "junior.rebaixado@gmail.com",
+"nome": "Junior"
+    }
+]
